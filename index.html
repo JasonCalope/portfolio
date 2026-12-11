@@ -31,6 +31,8 @@
     width: 100%;
   }
 
+  
+
   body {
     width: 100%;
     min-height: 100vh;
@@ -385,6 +387,7 @@
   /* ── SECTION LABELS ── */
   .section-tag {
     display: inline-flex;
+    align-self: flex-start;
     background: #222320;
     border: 1px solid #5b5c55;
     border-radius: 100px;
@@ -1452,31 +1455,95 @@
     display: block;
   }
 
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--bg); }
+  .testimonial-card {
+    padding: clamp(24px, 4vw, 48px);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .testimonial-rating {
+    margin-bottom: 20px;
+    color: var(--accent);
+    font-size: 24px;
+  }
+  .testimonial-quote {
+    color: var(--text-primary);
+    font-size: 18px;
+    line-height: 1.7;
+  }
+  .testimonial-date {
+    display: block;
+    margin: 24px 0 8px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .testimonial-attribution {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-primary);
+    font-family: 'Radio Canada Big', sans-serif;
+    font-size: 20px;
+  }
+  .testimonial-author img {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border2);
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .testimonial-link {
+    color: var(--accent);
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .testimonial-link:hover { text-decoration: underline; }
+
   /* ── FOOTER CTA ── */
   .footer-cta {
     padding: 80px 0 40px;
   }
   .footer-cta-inner {
-    width: min(100%, 1328px);
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 0 clamp(16px, 2vw, 24px) 40px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 40px 0;
+    background: linear-gradient(135deg, #a0ce14, #e3f988, #a0ce14);
+    /* background: #d1ed68; */
     border-bottom: 1px solid var(--border);
     margin-bottom: 32px;
+   
   }
   .footer-row1 {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-    margin-bottom: 32px;
+    margin-bottom: 0;
+  }
+  .footer-row1 .btn-primary {
+    background: #111111;
+    color: #d1ed68;
+  
   }
   .footer-heading {
     font-family: 'Radio Canada Big', sans-serif;
     font-size: 44px;
     font-weight: 400;
     letter-spacing: -2px;
-    color: var(--text-primary);
+    color: #000000;
   }
   .footer-social {
     display: flex;
@@ -1544,6 +1611,7 @@
       <a href="#about">About</a>
       <a href="#projects">Project</a>
       <a href="#awards">Award</a>
+      <a href="#testimonials">Feedback</a>
       <a href="#footer-cta">Contact Us</a>
       <div class="available-badge">
         <div class="available-dot"></div>
@@ -2027,7 +2095,7 @@
         <p class="card-subtitle">6+ years of experience in web, UI/UX, graphic, and motion design, creating responsive websites, branding, ads, and user-focused digital experiences.</p>
         <div class="exp-item">
           <div class="exp-left">
-
+ 
             <div class="exp-logo">
               
               <img src="https://res.cloudinary.com/f1q5hdgy/image/upload/v1785747809/Figure_studioflux-creative.png_gpy3w0.png" alt="Eclerx Philippines" height="auto" width="100%">
@@ -2039,6 +2107,32 @@
             </div>
           </div>
           <span class="exp-date">Feb 2022 – Present</span>
+        </div>
+        <div class="exp-item">
+          <div class="exp-left">
+            <div class="exp-logo" style="background: #ffffff;">
+              <svg width="153" height="122" viewBox="0 0 153 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="152.88" height="121.38" />
+<g clip-path="url(#clip0_102_4)">
+<rect width="122.88" height="91.38" transform="translate(15 15)" />
+<path d="M87.19 15L95.56 26.74L137.88 15H87.19ZM43.19 106.38L66.08 84L52.3 69.19L43.18 106.38H43.19ZM83.7 15L71.46 26L92.05 26.77L83.7 15ZM36.11 15L40.53 24L64.76 25.51L36.11 15ZM49.11 61.73L67 28.33L15 25.52L49.09 61.73H49.11ZM51.19 63.84L68.08 82L86.73 63.72L92.52 29.72L69.79 28.51L51.17 63.84H51.19Z" fill="#29B2FE"/>
+</g>
+<defs>
+<clipPath id="clip0_102_4">
+<rect width="122.88" height="91.38"  transform="translate(15 15)"/>
+</clipPath>
+</defs>
+</svg>
+
+
+              <!-- <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAY1BMVEX////4/P/0+f7w9v661fhjovHM3/qCs/SUv/UAgO0AcOsAbOsAaesOhO7C2vnY6Pvl8P2kyPaw0fhYnfHE3frR4/oAdewAeewAfO0ri+5PmfAAc+wAf+0AeOyZwfWKuPRwqvK16K7yAAAAh0lEQVR4Ad3LwwEEQQAEwF6bY0/+SZ6N96GeDfyzZC/NUtzIixI7Vd20XT9UY4KzsZzmul5mrITQIk9xi3WcCyHkojQZ8YgZa62olZSG4Qndtc0irOUZnuXGLYPdwStr43dHSfDSzHc/HvBaza0jeI1p3xZ4w5tixTvERLzVVnirrPDejO+3BXE2CASMVEIeAAAAAElFTkSuQmCC" alt="Freelancer" height="auto" width="100%"> -->
+            </div>
+            <div class="exp-info">
+              <h4>Freelancer <span style="font-size:12px;font-weight:400;color:var(--text-dim);">Part-Time</span></h4>
+              <div class="exp-role">Web Designer, SEO specialist</div>
+            </div>
+          </div>
+          <span class="exp-date">November 9, 2026 – December 12, 2026</span>
         </div>
         <div class="exp-item">
           <div class="exp-left">
@@ -2431,12 +2525,37 @@
   </div>
 </section>
 
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header-left">
+        <span class="section-tag">Client Feedback</span>
+        <h2 class="section-heading display">What people say about my work.</h2>
+      </div>
+    </div>
+
+    <article class="testimonial-card">
+      <div class="testimonial-rating" role="img" aria-label="5 out of 5 stars">★ ★ ★ ★ ★ </div>
+      <blockquote class="testimonial-quote">
+        <p>Jason delivers quality work on time every time and is very attentive and detail oriented. He has done a great job building our Duda websites and is excellent with graphic design and SEO as well. Highly Recommend!</p>
+        <time class="testimonial-date" datetime="2026-11-19">19 November, 2026</time>
+      </blockquote>
+      <div class="testimonial-attribution">
+        
+          <span class="testimonial-author"><img src="https://www.freelancer.com/ppic/313395556/logo/8868573/profile_logo_8868573.jpg?image-optimizer=force&amp;format=webply&amp;width=120" alt="" width="40" height="40" loading="lazy">Chris</span>
+        <a class="testimonial-link" href="https://www.freelancer.com/u/Jasonkid123?review_context_id=40821545&amp;review_type=project&amp;frm=Jasonkid123&amp;sb=t" target="_blank" rel="noopener noreferrer">View original review</a>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- ── FOOTER CTA ── -->
 <div class="footer-cta" id="footer-cta">
   <div class="footer-cta-inner">
-    <div class="footer-row1">
-      <h2 class="footer-heading display">My work, your next inspiration.</h2>
-      <a href="mailto:calopejason.cj@gmail.com" class="btn-primary">Contact Now</a>
+    <div class="footer-row1 container">
+      <h2 class="footer-heading display">Need A Website That Stands Out?</h2>
+      <a href="mailto:calopejason.cj@gmail.com" class="btn-primary">Work With Me</a>
     </div>
   </div>
   <div class="footer-social">
@@ -2593,7 +2712,7 @@
   const navBackdrop = document.getElementById('navBackdrop');
   const mobileNav = document.getElementById('mobileNav');
   const navLinks = document.querySelectorAll('nav a');
-  const sections = ['hero','services','about','clients','projects','awards','footer-cta'];
+  const sections = ['hero','services','about','clients','projects','awards','testimonials','footer-cta'];
 
   function setNavOpen(open) {
     mobileNav.classList.toggle('open', open);
